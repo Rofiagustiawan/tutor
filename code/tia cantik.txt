@@ -1,0 +1,9 @@
+# Contoh List 
+buah = ["yemima", "saleha", "ana", "rofi", "nawir"]
+
+# Mengubah isi Listbuah[1] = "tia"
+
+# Menambah data
+buah.append("aura")
+
+print(buah)
